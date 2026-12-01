@@ -634,17 +634,20 @@
                 </div>
 
                 <!-- Responsive 16:9 Google Drive Preview Frame -->
-                <div class="relative w-full h-[700px] sm:h-auto sm:aspect-video rounded-2xl overflow-hidden bg-black border border-white/10 shadow-inner">
-
-                    <iframe
-                        src="https://drive.google.com/file/d/1QtjAPQMEUAv3iW8AJPktcND30oyeAOUl/preview"
-
-                        class="w-full h-full"
-                        title="FlowVex AI Demo Walkthrough Video"
-                        allow="autoplay; fullscreen"
-                        allowfullscreen>
-                    </iframe>
-                </div>
+                <div class="relative w-full h-[300px] sm:h-auto sm:aspect-video rounded-2xl overflow-hidden bg-black border border-white/10 shadow-inner">
+  <iframe
+    src="https://drive.google.com/file/d/1QtJAPQMEUAv3iW8AJPktcND30oyeAOU1/preview"
+    class="w-full h-full pointer-events-none"
+    title="FlowVex AI Demo Walkthrough Video"
+    allow="autoplay; fullscreen"
+    allowfullscreen>
+  </iframe>
+  <a href="https://drive.google.com/file/d/1QtJAPQMEUAv3iW8AJPktcND30oyeAOU1/view?usp=sharing"
+     target="_blank" rel="noopener noreferrer"
+     aria-label="Open Main Demo Video in New Tab"
+     class="absolute inset-0 z-10 block">
+  </a>
+</div>
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-6">
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-6">
   <!-- Example Video 1 -->
@@ -657,7 +660,7 @@
         Open in New Tab
       </a>
     </div>
-    <div class="relative w-full h-[300px] sm:h-auto sm:aspect-video rounded-xl overflow-hidden bg-black border border-white/10 group">
+    <div class="relative w-full h-[300px] sm:h-auto sm:aspect-video rounded-xl overflow-hidden bg-black border border-white/10">
       <iframe
         src="https://drive.google.com/file/d/1lKe0Cpw9X_Lh7Q2l_7GZfYMWad5xA36Q/preview"
         class="w-full h-full pointer-events-none"
@@ -666,10 +669,7 @@
       <a href="https://drive.google.com/file/d/1lKe0Cpw9X_Lh7Q2l_7GZfYMWad5xA36Q/view?usp=sharing"
          target="_blank" rel="noopener noreferrer"
          aria-label="Open Example Workflow 1 in New Tab"
-         class="absolute inset-0 z-10 flex items-center justify-center bg-black/20 group-hover:bg-black/35 transition">
-        <span class="px-4 py-2 rounded-full bg-cyan-500/90 text-slate-950 font-semibold text-xs shadow-lg">
-          Watch Full Video ↗
-        </span>
+         class="absolute inset-0 z-10 block">
       </a>
     </div>
   </div>
@@ -684,7 +684,7 @@
         Open in New Tab
       </a>
     </div>
-    <div class="relative w-full h-[300px] sm:h-auto sm:aspect-video rounded-xl overflow-hidden bg-black border border-white/10 group">
+    <div class="relative w-full h-[300px] sm:h-auto sm:aspect-video rounded-xl overflow-hidden bg-black border border-white/10">
       <iframe
         src="https://drive.google.com/file/d/1KvchQvG1eowYdxBVdwMisGsNw21be9sK/preview"
         class="w-full h-full pointer-events-none"
@@ -693,10 +693,7 @@
       <a href="https://drive.google.com/file/d/1KvchQvG1eowYdxBVdwMisGsNw21be9sK/view?usp=sharing"
          target="_blank" rel="noopener noreferrer"
          aria-label="Open Example Workflow 2 in New Tab"
-         class="absolute inset-0 z-10 flex items-center justify-center bg-black/20 group-hover:bg-black/35 transition">
-        <span class="px-4 py-2 rounded-full bg-cyan-500/90 text-slate-950 font-semibold text-xs shadow-lg">
-          Watch Full Video ↗
-        </span>
+         class="absolute inset-0 z-10 block">
       </a>
     </div>
   </div>
