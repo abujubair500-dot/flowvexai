@@ -646,6 +646,7 @@
                     </iframe>
                 </div>
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-6">
   <!-- Example Video 1 -->
   <div class="bg-slate-900/70 border border-white/10 rounded-2xl p-4">
     <div class="flex items-center justify-between mb-3">
@@ -656,14 +657,20 @@
         Open in New Tab
       </a>
     </div>
-    <div class="relative w-full h-[350px] sm:h-auto sm:aspect-video rounded-xl overflow-hidden bg-black border border-white/10">
+    <div class="relative w-full h-[300px] sm:h-auto sm:aspect-video rounded-xl overflow-hidden bg-black border border-white/10 group">
       <iframe
         src="https://drive.google.com/file/d/1lKe0Cpw9X_Lh7Q2l_7GZfYMWad5xA36Q/preview"
-        class="w-full h-full"
-        title="Example Workflow Video 1"
-        allow="autoplay; fullscreen"
-        allowfullscreen>
+        class="w-full h-full pointer-events-none"
+        title="Example Workflow Video 1">
       </iframe>
+      <a href="https://drive.google.com/file/d/1lKe0Cpw9X_Lh7Q2l_7GZfYMWad5xA36Q/view?usp=sharing"
+         target="_blank" rel="noopener noreferrer"
+         aria-label="Open Example Workflow 1 in New Tab"
+         class="absolute inset-0 z-10 flex items-center justify-center bg-black/20 group-hover:bg-black/35 transition">
+        <span class="px-4 py-2 rounded-full bg-cyan-500/90 text-slate-950 font-semibold text-xs shadow-lg">
+          Watch Full Video ↗
+        </span>
+      </a>
     </div>
   </div>
 
@@ -677,18 +684,23 @@
         Open in New Tab
       </a>
     </div>
-    <div class="relative w-full h-[350px] sm:h-auto sm:aspect-video rounded-xl overflow-hidden bg-black border border-white/10">
+    <div class="relative w-full h-[300px] sm:h-auto sm:aspect-video rounded-xl overflow-hidden bg-black border border-white/10 group">
       <iframe
         src="https://drive.google.com/file/d/1KvchQvG1eowYdxBVdwMisGsNw21be9sK/preview"
-        class="w-full h-full"
-        title="Example Workflow Video 2"
-        allow="autoplay; fullscreen"
-        allowfullscreen>
+        class="w-full h-full pointer-events-none"
+        title="Example Workflow Video 2">
       </iframe>
+      <a href="https://drive.google.com/file/d/1KvchQvG1eowYdxBVdwMisGsNw21be9sK/view?usp=sharing"
+         target="_blank" rel="noopener noreferrer"
+         aria-label="Open Example Workflow 2 in New Tab"
+         class="absolute inset-0 z-10 flex items-center justify-center bg-black/20 group-hover:bg-black/35 transition">
+        <span class="px-4 py-2 rounded-full bg-cyan-500/90 text-slate-950 font-semibold text-xs shadow-lg">
+          Watch Full Video ↗
+        </span>
+      </a>
     </div>
   </div>
 </div>
-
 
                 <!-- Bottom Video Action Bar -->
                 <div class="mt-5 flex flex-col sm:flex-row items-center justify-between gap-4 pt-2">
