@@ -635,19 +635,23 @@
                 </div>
 
                 <!-- Responsive 16:9 Google Drive Preview Frame -->
-                <div class="relative w-full h-[300px] sm:h-auto sm:aspect-video rounded-2xl overflow-hidden bg-black border border-white/10 shadow-inner">
+                <!-- Mobile: Direct Google Drive Link (No iframe error toast) -->
+<a href="https://drive.google.com/file/d/1v8VCvQgFL3IsnfBgOR5jX5mEHyX2DEgl/view?usp=sharing"
+   target="_blank" rel="noopener noreferrer"
+   class="md:hidden flex flex-col items-center justify-center w-full h-[220px] rounded-2xl bg-slate-950 border border-white/10 text-center px-4">
+  <span class="text-sm font-semibold text-cyan-400">Open Demo Walkthrough in Google Drive ↗</span>
+  <span class="text-xs text-slate-400 mt-1">Tap to open video in a new tab</span>
+</a>
+
+<!-- Desktop: Normal Google Drive Embed Player -->
+<div class="hidden md:block relative w-full aspect-video rounded-2xl overflow-hidden bg-black border border-white/10 shadow-inner">
   <iframe
     src="https://drive.google.com/file/d/1v8VCvQgFL3IsnfBgOR5jX5mEHyX2DEgl/preview"
-    class="w-full h-full pointer-events-none"
+    class="w-full h-full"
     title="FlowVex AI Demo Walkthrough Video"
     allow="autoplay; fullscreen"
     allowfullscreen>
   </iframe>
-  <a href="https://drive.google.com/file/d/1v8VCvQgFL3IsnfBgOR5jX5mEHyX5mEHyX2DEgl/view?usp=sharing"
-     target="_blank" rel="noopener noreferrer"
-     aria-label="Open Main Demo Video in New Tab"
-     class="absolute inset-0 z-10 block">
-  </a>
 </div>
 
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-6">
@@ -662,17 +666,24 @@
         Open in New Tab
       </a>
     </div>
-    <div class="relative w-full h-[300px] sm:h-auto sm:aspect-video rounded-xl overflow-hidden bg-black border border-white/10">
+
+    <!-- Mobile: Direct New Tab Link -->
+    <a href="https://drive.google.com/file/d/1lKe0Cpw9X_Lh7Q2l_7GZfYMWad5xA36Q/view?usp=sharing"
+       target="_blank" rel="noopener noreferrer"
+       class="md:hidden flex flex-col items-center justify-center w-full h-[200px] rounded-xl bg-slate-950 border border-white/10 text-center px-4">
+      <span class="text-sm font-semibold text-cyan-400">Open in Google Drive ↗</span>
+      <span class="text-xs text-slate-400 mt-1">Tap to open in a new tab</span>
+    </a>
+
+    <!-- Desktop: Embed Preview -->
+    <div class="hidden md:block relative w-full aspect-video rounded-xl overflow-hidden bg-black border border-white/10">
       <iframe
         src="https://drive.google.com/file/d/1lKe0Cpw9X_Lh7Q2l_7GZfYMWad5xA36Q/preview"
-        class="w-full h-full pointer-events-none"
-        title="Example Workflow Video 1">
+        class="w-full h-full"
+        title="Example Workflow Video 1"
+        allow="autoplay; fullscreen"
+        allowfullscreen>
       </iframe>
-      <a href="https://drive.google.com/file/d/1lKe0Cpw9X_Lh7Q2l_7GZfYMWad5xA36Q/view?usp=sharing"
-         target="_blank" rel="noopener noreferrer"
-         aria-label="Open Example Workflow 1 in New Tab"
-         class="absolute inset-0 z-10 block">
-      </a>
     </div>
   </div>
 
@@ -686,20 +697,27 @@
         Open in New Tab
       </a>
     </div>
-    <div class="relative w-full h-[300px] sm:h-auto sm:aspect-video rounded-xl overflow-hidden bg-black border border-white/10">
+
+    <!-- Mobile: Direct New Tab Link -->
+    <a href="https://drive.google.com/file/d/1KvchQvG1eowYdxBVdwMisGsNw21be9sK/view?usp=sharing"
+       target="_blank" rel="noopener noreferrer"
+       class="md:hidden flex flex-col items-center justify-center w-full h-[200px] rounded-xl bg-slate-950 border border-white/10 text-center px-4">
+      <span class="text-sm font-semibold text-cyan-400">Open in Google Drive ↗</span>
+      <span class="text-xs text-slate-400 mt-1">Tap to open in a new tab</span>
+    </a>
+
+    <!-- Desktop: Embed Preview -->
+    <div class="hidden md:block relative w-full aspect-video rounded-xl overflow-hidden bg-black border border-white/10">
       <iframe
         src="https://drive.google.com/file/d/1KvchQvG1eowYdxBVdwMisGsNw21be9sK/preview"
-        class="w-full h-full pointer-events-none"
-        title="Example Workflow Video 2">
+        class="w-full h-full"
+        title="Example Workflow Video 2"
+        allow="autoplay; fullscreen"
+        allowfullscreen>
       </iframe>
-      <a href="https://drive.google.com/file/d/1KvchQvG1eowYdxBVdwMisGsNw21be9sK/view?usp=sharing"
-         target="_blank" rel="noopener noreferrer"
-         aria-label="Open Example Workflow 2 in New Tab"
-         class="absolute inset-0 z-10 block">
-      </a>
     </div>
   </div>
-</div>
+
 
                 <!-- Bottom Video Action Bar -->
                 <div class="mt-5 flex flex-col sm:flex-row items-center justify-between gap-4 pt-2">
